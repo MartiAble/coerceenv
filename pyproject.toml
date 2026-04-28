@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "coerceenv"
+version = "0.1.0"
+description = "Tiny dependency-free environment variable parsing for Python."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "MartiAble", email = "MartiAble@users.noreply.github.com" }
+]
+keywords = ["env", "environment", "configuration", "settings", "parsing"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://github.com/MartiAble/coerceenv"
+Repository = "https://github.com/MartiAble/coerceenv"
+Issues = "https://github.com/MartiAble/coerceenv/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/coerceenv"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
